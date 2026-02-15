@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="it" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Morgan | Web Developer Portfolio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    .font-heading { font-family: 'Syne', sans-serif; }
+    .font-mono { font-family: 'Space Mono', monospace; }
+    
+    .gradient-text {
+      background: linear-gradient(135deg, #ff6b35, #f7c59f, #ff6b35);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradient-shift 4s ease infinite;
+    }
+    
+    @keyframes gradient-shift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .project-card { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+    .project-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(255, 107, 53, 0.1); }
+  </style>
+ </head>
+ <body class="h-full bg-[#0a0a0f] text-[#e8e8e8] selection:bg-[#ff6b35] selection:text-black">
+
+  <nav class="fixed top-0 w-full z-50 p-6 bg-[#0a0a0f]/90 backdrop-blur-xl border-b border-white/5">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="font-heading font-bold text-2xl text-[#ff6b35] tracking-tighter">
+        <span class="font-mono text-white">&lt;</span>AM<span class="font-mono text-white">/&gt;</span>
+      </div>
+      <div class="hidden md:flex gap-10 font-mono text-xs tracking-widest uppercase">
+        <a href="#projects" class="hover:text-[#ff6b35] transition-colors">Progetti</a>
+        <a href="#skills" class="hover:text-[#ff6b35] transition-colors">Competenze</a>
+        <a href="#cv" class="hover:text-[#ff6b35] transition-colors text-[#ff6b35]">Download CV</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="min-h-screen flex items-center justify-center px-6 pt-20">
+    <div class="max-w-4xl text-center">
+      <p class="font-mono text-[#ff6b35] mb-6 tracking-[0.3em] uppercase animate-pulse">Disponibile per nuovi progetti</p>
+      <h1 class="font-heading text-6xl md:text-9xl mb-8 font-extrabold tracking-tight">
+        SHAHZAD <span class="gradient-text">ARSLAN</span>
+      </h1>
+      <p class="font-mono text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed">
+        Sviluppatore Web specializzato in interfacce interattive e soluzioni creative. Trasformo concetti complessi in esperienze digitali fluide.
+      </p>
+      <div class="mt-12 flex flex-wrap justify-center gap-6">
+        <a href="#projects" class="px-10 py-4 bg-[#ff6b35] text-black font-heading font-bold rounded-full hover:scale-105 transition-transform">VEDI PROGETTI</a>
+        <a href="#cv" class="px-10 py-4 border border-white/20 font-heading font-bold rounded-full hover:bg-white hover:text-black transition-all">IL MIO CV</a>
+      </div>
+    </div>
+  </header>
+
+    <section id="projects" class="py-32 px-6 bg-[#0d0d14]">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-6">
+        <div>
+          <p class="font-mono text-[#ff6b35] mb-2 uppercase tracking-widest">Lavori Selezionati</p>
+          <h2 class="font-heading text-5xl font-bold">I Miei <span class="gradient-text">Progetti</span></h2>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div class="project-card group bg-[#1a1a2e] rounded-[2rem] overflow-hidden border border-white/5 p-8 flex flex-col h-full">
+          <div class="w-16 h-16 bg-red-500/10 rounded-2xl flex items-center justify-center text-3xl mb-8 group-hover:scale-110 transition-transform">🎮</div>
+          <h3 class="font-heading text-2xl mb-4">Quiz Game Interattivo</h3>
+          <p class="font-mono text-sm text-gray-400 mb-8 flex-grow">
+            Applicazione con sistema di categorie dinamiche (Storia, Scienza, Sport) e gestione del punteggio in tempo reale tramite JavaScript ES6.
+          </p>
+          <div class="flex gap-3 font-mono text-[10px] text-[#ff6b35] font-bold uppercase">
+            <span class="bg-black px-3 py-1 rounded-md">Logic Design</span>
+            <span class="bg-black px-3 py-1 rounded-md">Vanilla JS</span>
+          </div>
+        </div>
+
+        <div class="project-card group bg-[#1a1a2e] rounded-[2rem] overflow-hidden border border-white/5 p-8 flex flex-col h-full">
+          <div class="w-16 h-16 bg-purple-500/10 rounded-2xl flex items-center justify-center text-3xl mb-8 group-hover:scale-110 transition-transform">🐺</div>
+          <h3 class="font-heading text-2xl mb-4">Teen Wolf Fan Hub</h3>
+          <p class="font-mono text-sm text-gray-400 mb-8 flex-grow">
+            Landing page immersiva con navigazione ancora flessibile, sezioni personaggi e integrazione di quiz esterni.
+          </p>
+          <div class="flex gap-3 font-mono text-[10px] text-[#ff6b35] font-bold uppercase">
+            <span class="bg-black px-3 py-1 rounded-md">UI Layout</span>
+            <span class="bg-black px-3 py-1 rounded-md">Multimedia</span>
+          </div>
+        </div>
+
+        <div class="project-card group bg-[#1a1a2e] rounded-[2rem] overflow-hidden border border-white/5 p-8 flex flex-col h-full">
+          <div class="w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center text-3xl mb-8 group-hover:scale-110 transition-transform">🔍</div>
+          <h3 class="font-heading text-2xl mb-4">Detective Conan Site</h3>
+          <p class="font-mono text-sm text-gray-400 mb-8 flex-grow">
+            Sito informativo strutturato con CSS Grid, gallerie immagini responsive e catalogazione dinamica di film ed episodi.
+          </p>
+          <div class="flex gap-3 font-mono text-[10px] text-[#ff6b35] font-bold uppercase">
+            <span class="bg-black px-3 py-1 rounded-md">CSS Grid</span>
+            <span class="bg-black px-3 py-1 rounded-md">Architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="py-32 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="font-heading text-4xl mb-16">Tecnologie <span class="text-[#ff6b35]">&amp;</span> Skill</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="p-6 bg-[#1a1a2e] rounded-2xl border border-white/5">
+          <p class="font-mono text-xs text-[#ff6b35] mb-2 font-bold">LOGICA</p>
+          <p class="font-heading text-lg">JavaScript</p>
+        </div>
+        <div class="p-6 bg-[#1a1a2e] rounded-2xl border border-white/5">
+          <p class="font-mono text-xs text-[#ff6b35] mb-2 font-bold">LAYOUT</p>
+          <p class="font-heading text-lg">Tailwind CSS</p>
+        </div>
+        <div class="p-6 bg-[#1a1a2e] rounded-2xl border border-white/5">
+          <p class="font-mono text-xs text-[#ff6b35] mb-2 font-bold">STRUTTURA</p>
+          <p class="font-heading text-lg">HTML5/CSS3</p>
+        </div>
+        <div class="p-6 bg-[#1a1a2e] rounded-2xl border border-white/5">
+          <p class="font-mono text-xs text-[#ff6b35] mb-2 font-bold">DESIGN</p>
+          <p class="font-heading text-lg">Responsive UI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cv" class="py-24 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="relative bg-gradient-to-br from-[#1a1a2e] to-[#0a0a0f] rounded-[3rem] p-12 border border-[#ff6b35]/20 text-center md:text-left flex flex-col md:flex-row items-center gap-12 overflow-hidden">
+        <div class="flex-grow z-10">
+          <h3 class="font-heading text-4xl mb-4">Pronto per la prossima <span class="text-[#ff6b35]">sfida.</span></h3>
+          <p class="font-mono text-gray-400 mb-0 max-w-md">
+            Scopri di più sul mio percorso tecnico e professionale scaricando il mio curriculum vitae completo.
+          </p>
+        </div>
+        <div class="z-10">
+          <a href="Cv (arslan).pdf" download class="group flex items-center gap-4 bg-[#ff6b35] text-black px-10 py-5 rounded-full font-heading font-bold text-lg hover:scale-105 transition-all shadow-xl shadow-[#ff6b35]/20">
+            SCARICA CV
+            <svg class="w-6 h-6 group-hover:translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+          </a>
+        </div>
+        <div class="absolute -right-20 -bottom-20 w-64 h-64 bg-[#ff6b35]/10 blur-[100px] rounded-full"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-12 px-6 border-t border-white/5 text-center font-mono text-[10px] text-gray-500 tracking-widest uppercase">
+    &copy; 2024 Alex Morgan — Progettato per l'eccellenza digitale.
+  </footer>
+
+  <script>
+    // Smooth scroll per i link della navigazione
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+ </body>
+</html>
